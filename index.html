@@ -610,10 +610,31 @@
        SERVICES
     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
     .services {
-      background: var(--cream);
-      border-top: 1px solid rgba(189,176,160,.33);
+      background: var(--espresso);
+      color: var(--cream);
+      position: relative;
+      overflow: hidden;
     }
-    .services .wrap { padding-top: 56px; padding-bottom: 48px; }
+    .services .wrap { padding-top: 60px; padding-bottom: 60px; position: relative; z-index: 2; }
+    .svc__eyebrow {
+      display: flex; align-items: center; gap: 10px;
+      font-family: var(--sans); font-size: 11px; font-weight: 600;
+      letter-spacing: 2.4px; text-transform: uppercase; color: var(--gold);
+      margin: 0;
+    }
+    .svc__eyebrow-rule { flex: 1; height: 1px; background: rgba(196,168,78,.45); }
+    .svc__lockup { display: flex; flex-direction: column; align-items: center; text-align: center; margin: 30px 0 34px; }
+    .svc__mark { width: 112px; height: 112px; }
+    .svc__name { font-family: var(--serif); font-size: 28px; font-weight: 500; line-height: 1.1; color: var(--cream); margin-top: 14px; }
+    .svc__tagline { font-family: var(--sans); font-size: 11px; letter-spacing: 2.4px; text-transform: uppercase; color: var(--gold); font-weight: 500; margin-top: 8px; }
+    .services .svc-item { border-top-color: rgba(196,168,78,.33); }
+    .services .svc-item:last-of-type { border-bottom-color: rgba(196,168,78,.33); }
+    .services .svc-item__title { color: var(--cream); }
+    .services .svc-item__body { color: rgba(240,232,213,.8); }
+    .services .svc__note { color: rgba(240,232,213,.7); }
+    .services .svc__note strong { color: var(--cream); }
+    .book-btn--gold { background: var(--gold); color: var(--espresso); }
+    .book-btn--gold:hover { background: #D4BB66; }
     .svc__h2 {
       font-family: var(--serif);
       font-weight: 400;
@@ -694,10 +715,11 @@
        FOOTER
     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
     footer {
-      background: var(--espresso);
-      color: var(--cream);
+      background: var(--cream);
+      color: var(--espresso);
+      border-top: 1px solid rgba(196,168,78,.25);
     }
-    footer .wrap { padding-top: 38px; padding-bottom: 44px; }
+    footer .wrap { padding-top: 36px; padding-bottom: 44px; }
     .ft__brand { display: flex; align-items: center; gap: 14px; }
     .ft__seal { width: 60px; height: 60px; flex-shrink: 0; }
     .ft__name {
@@ -726,7 +748,7 @@
       gap: 22px 14px;
       font-family: var(--sans);
       font-size: 13px;
-      color: rgba(240,232,213,.72);
+      color: rgba(46,42,34,.78);
       font-weight: 300;
       line-height: 1.6;
     }
@@ -734,21 +756,21 @@
       font-size: 10px;
       letter-spacing: 1.6px;
       text-transform: uppercase;
-      color: var(--gold);
+      color: #8A7430;
       font-weight: 500;
       margin-bottom: 6px;
     }
     .ft__link {
       text-decoration: none;
-      color: inherit;
-      border-bottom: 1px solid rgba(196,168,78,.33);
+      color: var(--olive);
+      border-bottom: 1px solid rgba(74,92,58,.4);
     }
     .ft__copyright {
       margin-top: 32px;
       font-family: var(--sans);
       font-size: 10.5px;
       letter-spacing: 1.4px;
-      color: rgba(240,232,213,.4);
+      color: rgba(46,42,34,.68);
       font-weight: 400;
     }
 
@@ -1046,6 +1068,153 @@
   </section>
 
   <!-- ═══════════════════════════════════════
+       RESEARCH
+  ═══════════════════════════════════════ -->
+  <section class="research" id="research">
+    <div class="research__rules" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>The Evidence</span>
+      </div>
+
+      <h2 class="res__h2">
+        The research has <em style="font-style:italic;font-weight:400;color:var(--gold);">caught up.</em>
+      </h2>
+
+      <p class="res__sub">
+        In peer-reviewed trials, Reiki has been <em style="font-family:var(--serif);font-style:italic;color:var(--cream);font-weight:400;">associated with</em> reduced pain scores, lower anxiety, and measurable improvement in heart rate variability.
+      </p>
+
+      <div class="res__stats">
+        <div>
+          <div class="res__stat-label">Pain</div>
+          <div class="res__stat-desc">Reduced self-reported scores</div>
+        </div>
+        <div>
+          <div class="res__stat-label">Anxiety</div>
+          <div class="res__stat-desc">Lower STAI ratings post-session</div>
+        </div>
+        <div>
+          <div class="res__stat-label">HRV</div>
+          <div class="res__stat-desc">Measurable cardiac improvement</div>
+        </div>
+      </div>
+
+      <a class="res__link" href="assets/reiki-research.pdf" target="_blank" rel="noopener">
+        See the Research
+        <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
+          <path d="M1 5h12m-4-4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT WAYNE
+  ═══════════════════════════════════════ -->
+  <section class="about" id="about">
+    <div class="wrap">
+      <div class="eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>About your practitioner</span>
+      </div>
+
+      <div class="about__photo-wrap">
+        <img class="about__photo" src="assets/waynecastillo.jpeg" alt="Wayne Castillo, Jikiden Reiki Practitioner">
+        <div class="about__caption">
+          <div class="about__caption-name">Wayne Castillo, Jikiden Reiki Practitioner</div>
+          <div class="about__caption-role">West Buffalo Reiki</div>
+        </div>
+      </div>
+
+      <h2 class="about__h2">
+        From a high-pressure tech career to
+        <em style="font-style:italic;font-weight:400;color:rgba(46,42,34,.55);">healing support.</em>
+      </h2>
+
+      <div class="about__body">
+        <p>For over two decades I worked in tech, at companies like Microsoft, TIBCO, and MedImpact. I know the particular exhaustion of a fast-paced, high-stakes career from the inside.</p>
+        <p>Through deep meditation, I learned to release stuck energy in my own body. Back pain eased, flexibility returned, and long-held tension let go. Reiki became the way to offer that same release to anyone, whatever their background.</p>
+        <p>I trained in Jikiden Reiki, a traditional Japanese form valued for its simplicity and its unbroken line back to Reiki&#8217;s founder. Today I also volunteer as a Reiki practitioner at <a href="https://www.roswellpark.org/cancertalk/202301/what-reiki" target="_blank" rel="noopener">Roswell Park Comprehensive Cancer Center</a>, offering supportive care to people in cancer treatment, their caregivers, and staff.</p>
+      </div>
+
+      <details class="lineage">
+        <summary>
+          About the Jikiden lineage
+          <svg class="lineage__chev" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </summary>
+        <div class="lineage__body">
+          <p><em style="font-family:var(--serif);font-style:italic;font-weight:500;">Jikiden</em> <span style="font-family:var(--serif);">(直傳)</span> means &#8220;directly taught.&#8221; Mikao Usui taught Dr. Chujiro Hayashi, who taught Chiyoko Yamaguchi at 17. She practiced in Japan for over 65 years and taught her son Tadao Yamaguchi, now president of the Jikiden Reiki Institute in Kyoto.</p>
+          <p>The Yamaguchi family taught Frank Arjava Petter, who brought these teachings to the West. My teacher, Lorraine George-Young, trained directly with Arjava.</p>
+        </div>
+      </details>
+
+      <div class="about__body about__body--after">
+        <p>As a kid watching <em style="font-family:var(--serif);font-style:italic;font-weight:500;">The Karate Kid</em>, I saw Mr. Miyagi rub his hands together and rest them on Daniel&#8217;s injured knee. Now I know what that was.</p>
+        <p>I&#8217;m also studying at the New York Institute of Massage in Williamsville, deepening my understanding of anatomy and how the body holds tension.</p>
+      </div>
+
+      <div class="about__sig">
+        <div class="about__sig-name">Wayne Castillo</div>
+        <ul class="about__creds">
+          <li>Certified Jikiden Reiki Practitioner, Okuden</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       WHAT TO EXPECT
+  ═══════════════════════════════════════ -->
+  <section class="expect" id="what-to-expect">
+    <div class="wrap">
+      <div class="eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>Your first session</span>
+      </div>
+      <h2 class="exp__h2">Here&#8217;s what to expect.</h2>
+      <p class="exp__sub">Simple and straightforward. You&#8217;ll know what&#8217;s coming before you walk in.</p>
+
+      <ol class="exp__timeline">
+
+        <li class="exp__step">
+          <span class="exp__circle">1</span>
+          <h3 class="exp__title">Arrive</h3>
+          <p class="exp__para">116 West Ave has street parking nearby. You&#8217;ll be welcomed and walked up to the second-floor space. If stairs are a concern, book a travel session and I&#8217;ll come to you.</p>
+          <div class="exp__img">
+            <img src="assets/wbrlocation.png" alt="West Buffalo Reiki at 116 West Ave" style="object-position:center 62%;">
+          </div>
+        </li>
+
+        <li class="exp__step">
+          <span class="exp__circle">2</span>
+          <h3 class="exp__title">Intake</h3>
+          <p class="exp__para">We&#8217;ll talk briefly about what brought you in: sleep, pain, stress, recovery, or anything on your mind. Mention any areas you&#8217;d like extra attention, or anywhere you&#8217;d prefer hands stay away from.</p>
+        </li>
+
+        <li class="exp__step">
+          <span class="exp__circle">3</span>
+          <h3 class="exp__title">Session</h3>
+          <p class="exp__para">You&#8217;ll rest face-up on a heated table, fully clothed, with fresh sheets and soft sound bath music. Hands rest gently on the head and any areas you&#8217;ve asked for support. Most people drift; many fall asleep.</p>
+          <div class="exp__img">
+            <img src="assets/reikisession.jpeg" alt="Reiki session in progress">
+          </div>
+        </li>
+
+        <li class="exp__step">
+          <span class="exp__circle">4</span>
+          <h3 class="exp__title">After</h3>
+          <p class="exp__para">We&#8217;ll take a few minutes to talk through how the session felt and answer any questions.</p>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
        BENEFITS
   ═══════════════════════════════════════ -->
   <section class="benefits" id="benefits">
@@ -1116,164 +1285,22 @@
   </section>
 
   <!-- ═══════════════════════════════════════
-       WHAT TO EXPECT
-  ═══════════════════════════════════════ -->
-  <section class="expect" id="what-to-expect">
-    <div class="wrap">
-      <div class="eyebrow">
-        <span class="eyebrow-line"></span>
-        <span>Your first session</span>
-      </div>
-      <h2 class="exp__h2">Here&#8217;s what to expect.</h2>
-      <p class="exp__sub">Simple and straightforward. You&#8217;ll know what&#8217;s coming before you walk in.</p>
-
-      <ol class="exp__timeline">
-
-        <li class="exp__step">
-          <span class="exp__circle">1</span>
-          <h3 class="exp__title">Arrive</h3>
-          <p class="exp__para">116 West Ave sits on the NFTA-Metro #3 line, with street parking nearby. You&#8217;ll be welcomed and walked up to the second-floor space. If stairs are a concern, book a travel session and I&#8217;ll come to you.</p>
-        </li>
-
-        <li class="exp__step">
-          <span class="exp__circle">2</span>
-          <h3 class="exp__title">Intake</h3>
-          <p class="exp__para">We&#8217;ll talk briefly about what brought you in: sleep, pain, stress, recovery, or anything on your mind. Mention any areas you&#8217;d like extra attention, or anywhere you&#8217;d prefer hands stay away from.</p>
-        </li>
-
-        <li class="exp__step">
-          <span class="exp__circle">3</span>
-          <h3 class="exp__title">Session</h3>
-          <p class="exp__para">You&#8217;ll rest face-up on a heated table, fully clothed, with fresh sheets and soft sound bath music. Hands rest gently on the head and any areas you&#8217;ve asked for support. Most people drift; many fall asleep.</p>
-          <div class="exp__img">
-            <img src="assets/reikisession.jpeg" alt="Reiki session in progress">
-          </div>
-        </li>
-
-        <li class="exp__step">
-          <span class="exp__circle">4</span>
-          <h3 class="exp__title">After</h3>
-          <p class="exp__para">We&#8217;ll take a few minutes to talk through how the session felt and answer any questions.</p>
-        </li>
-
-      </ol>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════
-       ABOUT WAYNE
-  ═══════════════════════════════════════ -->
-  <section class="about" id="about">
-    <div class="wrap">
-      <div class="eyebrow">
-        <span class="eyebrow-line"></span>
-        <span>About your practitioner</span>
-      </div>
-
-      <div class="about__photo-wrap">
-        <img class="about__photo" src="assets/waynecastillo.jpeg" alt="Wayne Castillo, Jikiden Reiki Practitioner">
-        <div class="about__caption">
-          <div class="about__caption-name">Wayne Castillo, Jikiden Reiki Practitioner</div>
-          <div class="about__caption-role">West Buffalo Reiki</div>
-        </div>
-      </div>
-
-      <h2 class="about__h2">
-        From a high-pressure tech career to
-        <em style="font-style:italic;font-weight:400;color:rgba(46,42,34,.55);">healing support.</em>
-      </h2>
-
-      <div class="about__body">
-        <p>For over two decades I worked in tech, at companies like Microsoft, TIBCO, and MedImpact. I know the particular exhaustion of a fast-paced, high-stakes career from the inside.</p>
-        <p>Through deep meditation, I learned to release stuck energy in my own body. Back pain eased, flexibility returned, and long-held tension let go. Reiki became the way to offer that same release to anyone, whatever their background.</p>
-        <p>I trained in Jikiden Reiki, a traditional Japanese form valued for its simplicity and its unbroken line back to Reiki&#8217;s founder. Today I also volunteer as a Reiki practitioner at <a href="https://www.roswellpark.org/cancertalk/202301/what-reiki" target="_blank" rel="noopener">Roswell Park Comprehensive Cancer Center</a>, offering supportive care to people in cancer treatment, their caregivers, and staff.</p>
-      </div>
-
-      <details class="lineage">
-        <summary>
-          About the Jikiden lineage
-          <svg class="lineage__chev" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-            <path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5"/>
-          </svg>
-        </summary>
-        <div class="lineage__body">
-          <p><em style="font-family:var(--serif);font-style:italic;font-weight:500;">Jikiden</em> <span style="font-family:var(--serif);">(直傳)</span> means &#8220;directly taught.&#8221; Mikao Usui taught Dr. Chujiro Hayashi, who taught Chiyoko Yamaguchi at 17. She practiced in Japan for over 65 years and taught her son Tadao Yamaguchi, now president of the Jikiden Reiki Institute in Kyoto.</p>
-          <p>The Yamaguchi family taught Frank Arjava Petter, who brought these teachings to the West. My teacher, Lorraine George-Young, trained directly with Arjava.</p>
-        </div>
-      </details>
-
-      <div class="about__body about__body--after">
-        <p>As a kid watching <em style="font-family:var(--serif);font-style:italic;font-weight:500;">The Karate Kid</em>, I saw Mr. Miyagi rub his hands together and rest them on Daniel&#8217;s injured knee. Now I know what that was.</p>
-        <p>I&#8217;m also studying at the New York Institute of Massage in Williamsville, deepening my understanding of anatomy and how the body holds tension.</p>
-      </div>
-
-      <div class="about__sig">
-        <div class="about__sig-name">Wayne Castillo</div>
-        <ul class="about__creds">
-          <li>Certified Jikiden Reiki Practitioner, Okuden</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════
-       RESEARCH
-  ═══════════════════════════════════════ -->
-  <section class="research" id="research">
-    <div class="research__rules" aria-hidden="true"></div>
-    <div class="wrap">
-      <div class="eyebrow">
-        <span class="eyebrow-line"></span>
-        <span>The Evidence</span>
-      </div>
-
-      <h2 class="res__h2">
-        The research has <em style="font-style:italic;font-weight:400;color:var(--gold);">caught up.</em>
-      </h2>
-
-      <p class="res__sub">
-        In peer-reviewed trials, Reiki has been <em style="font-family:var(--serif);font-style:italic;color:var(--cream);font-weight:400;">associated with</em> reduced pain scores, lower anxiety, and measurable improvement in heart rate variability.
-      </p>
-
-      <div class="res__stats">
-        <div>
-          <div class="res__stat-label">Pain</div>
-          <div class="res__stat-desc">Reduced self-reported scores</div>
-        </div>
-        <div>
-          <div class="res__stat-label">Anxiety</div>
-          <div class="res__stat-desc">Lower STAI ratings post-session</div>
-        </div>
-        <div>
-          <div class="res__stat-label">HRV</div>
-          <div class="res__stat-desc">Measurable cardiac improvement</div>
-        </div>
-      </div>
-
-      <a class="res__link" href="assets/reiki-research.pdf" target="_blank" rel="noopener">
-        See the Research
-        <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
-          <path d="M1 5h12m-4-4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
-        </svg>
-      </a>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════
        SERVICES
   ═══════════════════════════════════════ -->
   <section class="services" id="services">
+    <div class="research__rules" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="eyebrow">
-        <span class="eyebrow-line"></span>
-        <span>What I offer</span>
+      <h2 class="svc__eyebrow"><span class="svc__eyebrow-rule"></span>What we offer<span class="svc__eyebrow-rule"></span></h2>
+      <div class="svc__lockup">
+        <img class="svc__mark" src="assets/bison.svg" alt="West Buffalo Reiki logo" width="112" height="112">
+        <div class="svc__name">West Buffalo Reiki</div>
+        <div class="svc__tagline">Stress Relief &amp; Healing Support · Allentown</div>
       </div>
-      <h2 class="svc__h2">Services</h2>
 
       <article class="svc-item">
         <h3 class="svc-item__title">Jikiden Reiki Session &#8212; In Studio</h3>
         <div class="svc-item__meta">60 minutes · $75</div>
-        <p class="svc-item__body">Rest fully clothed on a heated table with gentle sound bath music, at 116 West Ave on the Lower West Side. Served by the NFTA-Metro #3, with street parking nearby. Please arrive 5 minutes early.</p>
+        <p class="svc-item__body">Rest fully clothed on a heated table with gentle sound bath music, at 116 West Ave on the Lower West Side, with street parking nearby. Please arrive 5 minutes early.</p>
       </article>
 
       <article class="svc-item">
@@ -1283,7 +1310,7 @@
       </article>
 
       <div class="svc__cta">
-        <button class="book-btn js-book" type="button">
+        <button class="book-btn book-btn--gold js-book" type="button">
           Book a Session
           <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
             <path d="M1 5h12m-4-4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
@@ -1299,16 +1326,6 @@
   ═══════════════════════════════════════ -->
   <footer id="footer">
     <div class="wrap">
-      <div class="ft__brand">
-        <img class="ft__seal" src="assets/bison.svg" alt="West Buffalo Reiki logo">
-        <div>
-          <div class="ft__name">West Buffalo Reiki</div>
-          <div class="ft__subtitle">Stress Relief &amp; Healing Support · Allentown</div>
-        </div>
-      </div>
-
-      <div class="ft__rule"></div>
-
       <div class="ft__grid">
         <div>
           <div class="ft__label">Visit</div>
@@ -1364,10 +1381,11 @@
       var bar    = document.getElementById('sticky-bar');
       var cta    = document.getElementById('book-cta');
       var footer = document.getElementById('footer');
-      var ctaOut = false, footerIn = false;
+      var svc    = document.getElementById('services');
+      var ctaOut = false, footerIn = false, svcIn = false;
 
       function update() {
-        var show = ctaOut && !footerIn;
+        var show = ctaOut && !footerIn && !svcIn;
         bar.classList.toggle('is-visible', show);
         bar.setAttribute('aria-hidden', show ? 'false' : 'true');
       }
@@ -1376,12 +1394,14 @@
         entries.forEach(function (e) {
           if (e.target === cta)    ctaOut   = !e.isIntersecting;
           if (e.target === footer)  footerIn =  e.isIntersecting;
+          if (e.target === svc)     svcIn    =  e.isIntersecting;
         });
         update();
       }, { threshold: 0 });
 
       io.observe(cta);
       io.observe(footer);
+      io.observe(svc);
     }());
 
     // Book buttons: navigate
