@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>West Buffalo Reiki — A Jikiden Reiki Practice</title>
-  <meta name="description" content="Jikiden Reiki in Buffalo, NY — authentic Japanese healing for stress, pain, fatigue, and sleep. Studio on the Lower West Side or travel sessions throughout WNY.">
+  <title>Reiki for Stress Relief &amp; Healing Support in Buffalo, NY · West Buffalo Reiki</title>
+  <meta name="description" content="Gentle, hands-on Reiki for stress, anxiety, sleep, and recovery from illness or surgery. Studio in Allentown, or travel sessions throughout WNY.">
 
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
@@ -832,6 +832,99 @@
     }
 
     /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       WHO I SEE
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+    .who { background: #E8DEC6; }
+    .who .wrap { padding-top: 40px; padding-bottom: 42px; }
+    .who .eyebrow { color: #8A7430; }
+    .who .eyebrow-line { background: #8A7430; }
+    .who__grid {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 20px;
+    }
+    .who__item {
+      border-top: 1px solid var(--taupe);
+      padding-top: 14px;
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--espresso);
+    }
+    @media (max-width: 520px) {
+      .who__grid { grid-template-columns: 1fr; gap: 10px; }
+    }
+
+    /* Highlighted benefit card */
+    .ben-card--accent {
+      border-color: var(--olive);
+      background: rgba(74,92,58,.06);
+    }
+
+    /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+       ABOUT — Roswell callout + lineage panel
+    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+    .about__callout {
+      padding: 16px 18px;
+      background: rgba(74,92,58,.07);
+      border-radius: 4px;
+    }
+    .about__callout a { color: var(--olive); font-weight: 400; }
+    .about__callout a:hover { color: var(--olive-deep); }
+    .lineage {
+      margin-top: 18px;
+      border-top: 1px solid rgba(189,176,160,.6);
+      border-bottom: 1px solid rgba(189,176,160,.6);
+    }
+    .lineage summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+      padding: 14px 0;
+      box-sizing: border-box;
+      cursor: pointer;
+      list-style: none;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--olive);
+    }
+    .lineage summary::-webkit-details-marker { display: none; }
+    .lineage__chev { transition: transform 150ms; }
+    .lineage[open] .lineage__chev { transform: rotate(180deg); }
+    .lineage__body {
+      padding-bottom: 18px;
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.65;
+      font-weight: 300;
+      color: var(--espresso);
+    }
+    .lineage__body p + p { margin-top: 12px; }
+    .about__body--after { margin-top: 18px; }
+    .about__creds {
+      list-style: none;
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .about__creds li {
+      font-family: var(--sans);
+      font-size: 11.5px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--olive);
+    }
+
+    /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
        STICKY BOOK BAR
     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
     .sticky-bar {
@@ -871,7 +964,7 @@
         <img class="top-nav__seal" src="assets/seal-512.png" alt="West Buffalo Reiki seal">
         <div class="top-nav__name">
           <span class="top-nav__title">West Buffalo Reiki</span>
-          <span class="top-nav__subtitle">A Jikiden Reiki Practice</span>
+          <span class="top-nav__subtitle">Stress Relief &amp; Healing Support</span>
         </div>
       </div>
       <a class="top-nav__book-link" href="https://book.squareup.com/appointments/pq6n0tx6c18fwi/location/LY8MJ2AP319DX/services" target="_blank" rel="noopener">Book a Session &rarr;</a>
@@ -880,19 +973,18 @@
     <div class="hero__body">
       <div class="eyebrow">
         <span class="eyebrow-line"></span>
-        <span>Traditional Japanese Reiki</span>
+        <span>Reiki in Allentown, Buffalo</span>
       </div>
 
       <h1 class="hero__h1">
-        <span>There&#8217;s another way</span>
-        <span>to find relief.</span>
+        Reiki for stress relief and <em style="font-style:italic;font-weight:400;color:#E2CF8F;">healing support.</em>
       </h1>
 
       <p class="hero__sub">
-        <strong style="font-weight:500;">Reiki (<em style="font-family:var(--serif);font-style:italic;color:var(--gold);">&#8220;ray-key&#8221;</em>) is an energy healing technique</strong> <span style="color:rgba(240,232,213,.6);">offered at major hospital systems as a complementary practice</span> <strong style="font-weight:500;">for those experiencing anxiety, pain, fatigue, or serious illness.</strong>
+        A gentle, hands-on practice offered in hospitals as complementary care for anxiety, pain, fatigue, and serious illness.
       </p>
       <p class="hero__p2">
-        <strong style="font-weight:500;color:var(--cream);">Book a session and try <em style="font-family:var(--serif);font-style:italic;color:var(--gold);">Jikiden Reiki</em></strong><span style="color:rgba(240,232,213,.6);"> &#8212; the direct-lineage method practiced and passed down in Japan for over a century.</span>
+        Sessions at 116 West Ave, or at your home anywhere in Western New York.
       </p>
 
       <div class="hero__stamp">
@@ -919,6 +1011,23 @@
   </section>
 
   <!-- ═══════════════════════════════════════
+       WHO I SEE
+  ═══════════════════════════════════════ -->
+  <section class="who" id="who">
+    <div class="wrap">
+      <div class="eyebrow">
+        <span class="eyebrow-line"></span>
+        <span>Who I see</span>
+      </div>
+      <ul class="who__grid">
+        <li class="who__item">People carrying chronic stress or burnout</li>
+        <li class="who__item">People recovering from surgery, injury, or illness</li>
+        <li class="who__item">People in cancer treatment, and the caregivers beside them</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
        WHAT IS REIKI
   ═══════════════════════════════════════ -->
   <section class="what-is-reiki" id="what-is-reiki">
@@ -932,9 +1041,8 @@
         <em style="font-style:italic;font-weight:400;color:rgba(46,42,34,.55);">Reiki helps it do that.</em>
       </h2>
       <div class="wir__body">
-        <p>Have you noticed that children seem to recover from injuries much faster than adults &#8212; and that elderly people tend to heal more slowly still?</p>
-        <p>This can be understood through the concept of life force energy, or <em style="font-family:var(--serif);font-style:italic;font-weight:500;">ki</em> in Japanese. When the body is unwell, it draws on its ki to restore balance. The more freely ki flows, the more readily the body can repair itself. Children are brimming with it. As we age and go through the ups and downs of life, that natural flow can become depleted or obstructed.</p>
-        <p>Reiki is a simple and gentle healing practice in which a trained practitioner enters a calm and open state of mind, allowing energy to flow freely while placing their hands on or near the recipient&#8217;s body. The body draws what it needs to support its natural ability to heal.</p>
+        <p>Children seem to recover from injuries faster than adults, and elderly people more slowly still. One way to understand this is life force energy, or <em style="font-family:var(--serif);font-style:italic;font-weight:500;">ki</em>. The more freely it flows, the more readily the body repairs itself.</p>
+        <p>Reiki (<em style="font-family:var(--serif);font-style:italic;font-weight:500;">&#8220;ray-key&#8221;</em>) is a simple, gentle practice. A trained practitioner settles into a calm, open state and places their hands on or near your body, and your body draws what it needs to support its natural ability to heal.</p>
       </div>
     </div>
   </section>
@@ -950,7 +1058,7 @@
       </div>
       <h2 class="ben__h2">What clients actually report.</h2>
       <p class="ben__disclaimer">
-        <strong style="font-weight:600;color:var(--espresso);">Reiki is a complementary practice</strong><span style="color:var(--espresso);"> and works best alongside &#8212; not instead of &#8212; medical care. The experiences below are what clients have shared.</span> <strong style="font-weight:600;color:var(--espresso);">Results vary, and nothing here is a medical claim.</strong>
+        <strong style="font-weight:600;color:var(--espresso);">Reiki is a complementary practice</strong><span style="color:var(--espresso);"> and works best alongside medical care. These are experiences clients have shared.</span> <strong style="font-weight:600;color:var(--espresso);">Results vary, and nothing here is a medical claim.</strong>
       </p>
 
       <div class="ben__grid">
@@ -964,21 +1072,19 @@
             </svg>
           </div>
           <h3 class="ben-card__title">Stress &amp; Anxiety</h3>
-          <p class="ben-card__body">Settles the wired-but-tired state. Drops the volume on a nervous system stuck on alert.</p>
+          <p class="ben-card__body">Settles the wired-but-tired state. A reset for anyone whose battery never gets back to full.</p>
         </div>
 
-        <div class="ben-card">
+        <div class="ben-card ben-card--accent">
           <span class="ben-card__num">02</span>
           <div class="ben-card__icon" aria-hidden="true">
             <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
-              <circle cx="18" cy="9" r="3" stroke="currentColor" stroke-width="1.3"/>
-              <path d="M12 28c0-6 3-10 6-10s6 4 6 10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-              <circle cx="23" cy="20" r="2.6" fill="currentColor" opacity=".18"/>
-              <circle cx="23" cy="20" r="1" fill="currentColor"/>
+              <path d="M18 30s-12-7-12-15a6.5 6.5 0 0 1 12-3.5A6.5 6.5 0 0 1 30 15c0 8-12 15-12 15z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+              <path d="M18 13v9M13.5 17.5h9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
             </svg>
           </div>
-          <h3 class="ben-card__title">Pain Support</h3>
-          <p class="ben-card__body">Used for over a century alongside medical care for chronic, recovery, and post-injury pain.</p>
+          <h3 class="ben-card__title">Healing Support</h3>
+          <p class="ben-card__body">For recovery from surgery, injury, or illness, and for people in treatment and those caring for them.</p>
         </div>
 
         <div class="ben-card">
@@ -997,13 +1103,14 @@
           <span class="ben-card__num">04</span>
           <div class="ben-card__icon" aria-hidden="true">
             <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
-              <path d="M5 25h26" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-              <path d="M9 25a9 9 0 0118 0" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
-              <path d="M18 10v-4M27 14l2.5-2.5M9 14l-2.5-2.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              <circle cx="18" cy="9" r="3" stroke="currentColor" stroke-width="1.3"/>
+              <path d="M12 28c0-6 3-10 6-10s6 4 6 10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              <circle cx="23" cy="20" r="2.6" fill="currentColor" opacity=".18"/>
+              <circle cx="23" cy="20" r="1" fill="currentColor"/>
             </svg>
           </div>
-          <h3 class="ben-card__title">Fatigue &amp; Burnout</h3>
-          <p class="ben-card__body">For the always-on. A 60-minute reset for people whose battery never gets back to full.</p>
+          <h3 class="ben-card__title">Pain Support</h3>
+          <p class="ben-card__body">Used for over a century alongside medical care for chronic, recovery, and post-injury pain.</p>
         </div>
 
       </div>
@@ -1020,43 +1127,35 @@
         <span>Your first session</span>
       </div>
       <h2 class="exp__h2">Here&#8217;s what to expect.</h2>
-      <p class="exp__sub">Simple and straightforward. You&#8217;ll know exactly what&#8217;s coming before you walk in.</p>
+      <p class="exp__sub">Simple and straightforward. You&#8217;ll know what&#8217;s coming before you walk in.</p>
 
       <ol class="exp__timeline">
 
         <li class="exp__step">
           <span class="exp__circle">1</span>
           <h3 class="exp__title">Arrive</h3>
-          <p class="exp__para">Find us at 116 West Ave &#8212; conveniently located along the NFTA-Metro #3 bus line, with street parking available on West Ave and surrounding streets.</p>
-          <p class="exp__para">You&#8217;ll be welcomed at the door and accompanied upstairs to the dedicated 2nd floor space. <strong style="font-weight:600;color:var(--espresso);">If stairs are a concern, please book a travel session and I will come to you instead.</strong></p>
-          <div class="exp__img">
-            <img src="assets/wbrlocation.png" alt="West Buffalo Reiki at 116 West Ave">
-          </div>
+          <p class="exp__para">116 West Ave sits on the NFTA-Metro #3 line, with street parking nearby. You&#8217;ll be welcomed and walked up to the second-floor space. If stairs are a concern, book a travel session and I&#8217;ll come to you.</p>
         </li>
 
         <li class="exp__step">
           <span class="exp__circle">2</span>
           <h3 class="exp__title">Intake</h3>
-          <p class="exp__para">We&#8217;ll talk briefly about what brought you in &#8212; sleep, pain, stress, or anything on your mind. This is a good time to mention any areas you&#8217;d like extra attention, or anywhere you&#8217;d prefer not to be touched.</p>
-          <p class="exp__para">Please silence your phone before we begin.</p>
+          <p class="exp__para">We&#8217;ll talk briefly about what brought you in: sleep, pain, stress, recovery, or anything on your mind. Mention any areas you&#8217;d like extra attention, or anywhere you&#8217;d prefer hands stay away from.</p>
         </li>
 
         <li class="exp__step">
           <span class="exp__circle">3</span>
           <h3 class="exp__title">Session</h3>
-          <p class="exp__para">You&#8217;ll lie face-up on a comfortable, heated table &#8212; fully clothed, shoes off &#8212; with freshly laundered sheets and soft sound bath music in the background.</p>
+          <p class="exp__para">You&#8217;ll rest face-up on a heated table, fully clothed, with fresh sheets and soft sound bath music. Hands rest gently on the head and any areas you&#8217;ve asked for support. Most people drift; many fall asleep.</p>
           <div class="exp__img">
             <img src="assets/reikisession.jpeg" alt="Reiki session in progress">
           </div>
-          <p class="exp__para">Hands are placed gently on various areas of the body, with a Japanese towel between the hands and your head. Most time is spent on the head and any areas you&#8217;ve asked for support. You&#8217;ll be asked to turn face-down at some point so the back can be addressed as well.</p>
-          <p class="exp__para">You might feel warmth, tingling, or a deep sense of stillness &#8212; or simply nothing at all. Most people drift. Many fall asleep.</p>
-          <p class="exp__para">The session closes with a gentle Japanese rubbing and tapping technique to help the body integrate and re-energize.</p>
         </li>
 
         <li class="exp__step">
           <span class="exp__circle">4</span>
           <h3 class="exp__title">After</h3>
-          <p class="exp__para">We&#8217;ll take a few minutes to talk through how the session felt and answer any questions you have.</p>
+          <p class="exp__para">We&#8217;ll take a few minutes to talk through how the session felt and answer any questions.</p>
         </li>
 
       </ol>
@@ -1082,34 +1181,42 @@
       </div>
 
       <h2 class="about__h2">
-        How a tech career led me to
-        <em style="font-style:italic;font-weight:400;color:rgba(46,42,34,.55);">traditional Japanese healing.</em>
+        From a high-pressure tech career to
+        <em style="font-style:italic;font-weight:400;color:rgba(46,42,34,.55);">healing support.</em>
       </h2>
 
       <div class="about__body">
-        <p>For over two decades I worked in the tech industry &#8212; at companies like Microsoft, TIBCO, and MedImpact, navigating complex systems, high-stakes projects, and the particular kind of exhaustion that comes from a fast-paced and stressful career.</p>
-        <p>Alongside that career, I explored many types of spiritual and meditation practices, eventually settling on the Kriya Yoga of Lahiri Mahasaya. Through that practice I discovered that I could unblock stuck energy within my body &#8212; back pain disappeared, flexibility improved, and I was finally able to let go of long-held grudges and past failures.</p>
-        <p>But I wondered: could I help my family and other people experience this kind of release, without asking them to take up a meditation practice first? Reiki was that answer.</p>
-        <p>I trained in Jikiden Reiki, an authentic Japanese lineage preserved before the proliferation of new styles that emerged in the West from the 1980s onward. <em style="font-family:var(--serif);font-style:italic;font-weight:500;">Jikiden</em> <span style="font-family:var(--serif);font-style:normal;font-weight:400;">(直傳)</span> means &#8220;directly taught.&#8221; Mikao Usui, the founder of Usui Reiki Ryoho, taught Dr. Chujiro Hayashi &#8212; a former captain and physician of the Imperial Japanese Navy. Dr. Hayashi taught Chiyoko Yamaguchi when she was just 17 years old. She continued to practice in Japan for over 65 years until her passing in 2003, and taught her son Tadao Yamaguchi, who is the current president of the Jikiden Reiki Institute, headquartered in Kyoto, Japan. The Yamaguchi family taught Frank &#8220;Arjava&#8221; Petter, a researcher and author who brought the original Japanese Reiki teachings to a Western audience. My teacher, Lorraine George-Young, received her Jikiden training directly from Arjava.</p>
-        <p>What drew me to Jikiden specifically was its simplicity and fidelity to the original teaching. As someone who has long appreciated Japanese culture and its tradition of preserving craft across generations, Jikiden felt like a natural home.</p>
-        <p>It also answered something I&#8217;d wondered about since childhood. There&#8217;s a scene in <em style="font-family:var(--serif);font-style:italic;font-weight:500;">The Karate Kid</em> where Mr. Miyagi places his hands on Daniel&#8217;s injured knee &#8212; rubbing them together, holding them still, and somehow making the pain go away. I didn&#8217;t have a name for what that was at the time. Now I do.</p>
-        <p>In Japan, Reiki was something practitioners brought to their families and neighbors. West Buffalo Reiki is here to offer this traditional practice to the people of this neighborhood and community.</p>
+        <p>For over two decades I worked in tech, at companies like Microsoft, TIBCO, and MedImpact. I know the particular exhaustion of a fast-paced, high-stakes career from the inside.</p>
+        <p class="about__callout">As a volunteer Reiki practitioner at <a href="https://www.roswellpark.org/cancertalk/202301/what-reiki" target="_blank" rel="noopener">Roswell Park Comprehensive Cancer Center</a>, I offer supportive care to people in cancer treatment, along with their caregivers and staff.</p>
+        <p>Through deep meditation, I learned to release stuck energy in my own body. Back pain eased, flexibility returned, and long-held tension let go. Reiki became the way to offer that same release to anyone, whatever their background.</p>
+        <p>I trained in Jikiden Reiki, a traditional Japanese form valued for its simplicity and its unbroken line back to Reiki&#8217;s founder.</p>
+      </div>
+
+      <details class="lineage">
+        <summary>
+          About the Jikiden lineage
+          <svg class="lineage__chev" width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+            <path d="M3 5l4 4 4-4" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </summary>
+        <div class="lineage__body">
+          <p><em style="font-family:var(--serif);font-style:italic;font-weight:500;">Jikiden</em> <span style="font-family:var(--serif);">(直傳)</span> means &#8220;directly taught.&#8221; Mikao Usui taught Dr. Chujiro Hayashi, who taught Chiyoko Yamaguchi at 17. She practiced in Japan for over 65 years and taught her son Tadao Yamaguchi, now president of the Jikiden Reiki Institute in Kyoto.</p>
+          <p>The Yamaguchi family taught Frank Arjava Petter, who brought these teachings to the West. My teacher, Lorraine George-Young, trained directly with Arjava.</p>
+        </div>
+      </details>
+
+      <div class="about__body about__body--after">
+        <p>As a kid watching <em style="font-family:var(--serif);font-style:italic;font-weight:500;">The Karate Kid</em>, I saw Mr. Miyagi rub his hands together and rest them on Daniel&#8217;s injured knee. Now I know what that was.</p>
+        <p>I&#8217;m also studying at the New York Institute of Massage in Williamsville, deepening my understanding of anatomy and how the body holds tension.</p>
       </div>
 
       <div class="about__sig">
         <div class="about__sig-name">Wayne Castillo</div>
-        <div class="about__sig-title">Certified Jikiden Reiki Practitioner · Okuden Degree</div>
-      </div>
-
-      <div class="cred-row">
-        <a href="https://www.iarpreiki.org/Sys/PublicProfile/98187988" target="_blank" rel="noopener" aria-label="IARP Member — International Association of Reiki Professionals">
-          <img class="cred-row__badge" src="assets/iarp-badge.jpeg" alt="IARP Registered Reiki Professional badge">
-        </a>
-        <div class="cred-row__text">
-          <span class="cred-row__label">Professional Membership</span>
-          <span class="cred-row__name">IARP Member · 2026</span>
-          <span class="cred-row__sub">International Association of Reiki Professionals · Registered Reiki Professional</span>
-        </div>
+        <ul class="about__creds">
+          <li>Certified Jikiden Reiki Practitioner, Okuden</li>
+          <li><a href="https://www.iarpreiki.org/Sys/PublicProfile/98187988" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">IARP Registered Reiki Professional</a></li>
+          <li>Volunteer Reiki Practitioner, Roswell Park Comprehensive Cancer Center</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -1164,22 +1271,20 @@
     <div class="wrap">
       <div class="eyebrow">
         <span class="eyebrow-line"></span>
-        <span>What we offer</span>
+        <span>What I offer</span>
       </div>
       <h2 class="svc__h2">Services</h2>
 
       <article class="svc-item">
-        <h3 class="svc-item__title">Jikiden Reiki at West Buffalo Reiki</h3>
+        <h3 class="svc-item__title">Reiki Session &#8212; In Studio</h3>
         <div class="svc-item__meta">60 minutes · $75</div>
-        <p class="svc-item__body">You&#8217;ll rest fully clothed on a heated treatment table with gentle sound bath music in the background. Sessions take place at 116 West Ave on the Lower West Side &#8212; served by the NFTA-Metro #3 bus, with street parking available on West Ave and surrounding streets.</p>
-        <p class="svc-item__body">Please arrive 5 minutes early. If stairs are a concern, please book a travel session instead.</p>
+        <p class="svc-item__body">Rest fully clothed on a heated table with gentle sound bath music, at 116 West Ave on the Lower West Side. Served by the NFTA-Metro #3, with street parking nearby. Please arrive 5 minutes early.</p>
       </article>
 
       <article class="svc-item">
-        <h3 class="svc-item__title">Jikiden Reiki Travel Session</h3>
+        <h3 class="svc-item__title">Reiki Session &#8212; At Your Home or Facility</h3>
         <div class="svc-item__meta">60 minutes · $120</div>
-        <p class="svc-item__body">I will travel to your WNY location, bringing the heated treatment table to you. Ideal for those with limited mobility, postoperative recovery, hospice care, or anyone who simply prefers the comfort of their own home or facility.</p>
-        <p class="svc-item__body">Please ensure the session space is free of distractions &#8212; including pets, children, and other people &#8212; so you can rest and receive fully.</p>
+        <p class="svc-item__body">I bring the heated table to you, anywhere in WNY. Ideal for limited mobility, recovery after surgery, hospice care, or anyone who rests best at home. Please set aside a quiet space, free of pets and other people.</p>
       </article>
 
       <div class="svc__cta">
@@ -1203,7 +1308,7 @@
         <img class="ft__seal" src="assets/seal-512.png" alt="West Buffalo Reiki seal">
         <div>
           <div class="ft__name">West Buffalo Reiki</div>
-          <div class="ft__subtitle">A Jikiden Reiki Practice</div>
+          <div class="ft__subtitle">Traditional Jikiden Reiki · Allentown, Buffalo</div>
         </div>
       </div>
 
@@ -1222,26 +1327,15 @@
         </div>
         <div>
           <div class="ft__label">Hours</div>
-          Mon &#8211; Fri<br>
           By Appointment
         </div>
         <div>
           <div class="ft__label">More</div>
           <a class="ft__link" href="assets/reiki-research.pdf" target="_blank" rel="noopener">Research</a>
         </div>
-        <div>
-          <div class="ft__label">Member</div>
-          <a class="ft__cred" href="https://www.iarpreiki.org/Sys/PublicProfile/98187988" target="_blank" rel="noopener" aria-label="IARP Member">
-            <img class="ft__cred-badge" src="assets/iarp-badge.jpeg" alt="IARP badge">
-            <div class="ft__cred-text">
-              <span class="ft__cred-name">IARP Member</span>
-              <span class="ft__cred-sub">Registered Reiki Professional</span>
-            </div>
-          </a>
-        </div>
       </div>
 
-      <p class="ft__copyright">&#169; 2026 West Buffalo Reiki LLC · A Jikiden Reiki Practice</p>
+      <p class="ft__copyright">&#169; 2026 West Buffalo Reiki LLC</p>
     </div>
   </footer>
 
