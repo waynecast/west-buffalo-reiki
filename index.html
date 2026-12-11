@@ -6,6 +6,15 @@
   <title>Reiki for Stress Relief &amp; Healing Support in Buffalo, NY · West Buffalo Reiki</title>
   <meta name="description" content="Gentle, hands-on Reiki for stress, anxiety, sleep, and recovery from illness or surgery. Studio in Allentown, or travel sessions throughout WNY.">
 
+  <!-- Google tag (Google Ads) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18626022607"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-18626022607');
+  </script>
+
   <link rel="icon" href="assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -313,6 +322,35 @@
       border-top: 1px solid rgba(189,176,160,.33);
     }
     .early-cta .wrap { padding-top: 28px; padding-bottom: 20px; }
+
+    /* New client offer */
+    .nc { scroll-margin-top: 16px; }
+    .nc .eyebrow { color: #8A7430; }
+    .nc .eyebrow-line { background: #8A7430; }
+    .nc__headline {
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 400;
+      line-height: 1.15;
+      color: var(--espresso);
+      margin: 12px 0 8px;
+    }
+    .nc__headline strong { font-weight: 600; color: var(--olive); }
+    .nc__body {
+      font-size: 15px;
+      line-height: 1.55;
+      color: rgba(46,42,34,.8);
+      margin: 0 0 18px;
+    }
+    .nc__note {
+      font-size: 12px;
+      line-height: 1.5;
+      color: rgba(46,42,34,.55);
+      margin: 12px 0 0;
+      text-align: center;
+    }
+    a.tel-link { color: inherit; text-decoration: none; }
+    a.tel-link:hover { text-decoration: underline; }
 
     /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
        WHAT IS REIKI
@@ -1067,7 +1105,7 @@
       <div class="hero__stamp">
         <span>116 WEST AVE, BUFFALO, NY</span>
         <span class="hero__dot"></span>
-        <span>(716) 333-5188</span>
+        <a class="tel-link" href="tel:+17163335188">(716) 333-5188</a>
       </div>
     </div>
     </div><!-- /.hero__inner -->
@@ -1078,12 +1116,21 @@
   ═══════════════════════════════════════ -->
   <section class="early-cta" id="book-cta">
     <div class="wrap">
+      <div class="nc" id="new-clients">
+        <div class="eyebrow">
+          <span class="eyebrow-line"></span>
+          <span>New clients</span>
+        </div>
+        <p class="nc__headline">Your first session is <strong>$45</strong>.</p>
+        <p class="nc__body">Book the 60-minute in-studio session. Your $30 first-visit discount is applied at checkout. Evening and weekend times available.</p>
+      </div>
       <button class="book-btn js-book" type="button">
         Book a Session
         <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
           <path d="M1 5h12m-4-4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
         </svg>
       </button>
+      <p class="nc__note">Opens our scheduler &middot; or call <a class="tel-link" href="tel:+17163335188">(716) 333-5188</a></p>
     </div>
   </section>
 
@@ -1358,7 +1405,7 @@
 
       <article class="svc-item">
         <h3 class="svc-item__title">Jikiden Reiki Session &#8212; In Studio</h3>
-        <div class="svc-item__meta">60 minutes · $75</div>
+        <div class="svc-item__meta">60 minutes · $75 · First visit $45 for new clients</div>
         <p class="svc-item__body">Rest fully clothed on a heated table with gentle sound bath music, at 116 West Ave on the Lower West Side, with street parking nearby. Please arrive 5 minutes early.</p>
       </article>
 
@@ -1375,7 +1422,7 @@
             <path d="M1 5h12m-4-4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
           </svg>
         </button>
-        <p class="svc__note">Opens our scheduler &middot; or call <strong>(716) 333-5188</strong></p>
+        <p class="svc__note">Opens our scheduler &middot; or call <strong><a class="tel-link" href="tel:+17163335188">(716) 333-5188</a></strong></p>
       </div>
     </div>
   </section>
@@ -1393,7 +1440,7 @@
         </div>
         <div>
           <div class="ft__label">Reach</div>
-          (716) 333-5188<br>
+          <a class="tel-link" href="tel:+17163335188">(716) 333-5188</a><br>
           wayne@westbuffaloreiki.com
         </div>
         <div>
@@ -1509,7 +1556,29 @@
     (function () {
       document.querySelectorAll('.js-book').forEach(function (btn) {
         btn.addEventListener('click', function () {
+          if (typeof gtag === 'function') {
+            gtag('event', 'conversion', {
+              'send_to': 'AW-18626022607/oEsDCKX2_cgdEM-ZyrFF',
+              'transport_type': 'beacon'
+            });
+          }
           window.open('https://book.squareup.com/appointments/pq6n0tx6c18fwi/location/LY8MJ2AP319DX/services', '_blank', 'noopener');
+        });
+      });
+    }());
+
+    // Phone links: report click-to-call conversions
+    (function () {
+      document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (typeof gtag === 'function') {
+            gtag('event', 'conversion', {
+              'send_to': 'AW-18626022607/1vHyCKj2_cgdEM-ZyrFF',
+              'value': 1.0,
+              'currency': 'USD',
+              'transport_type': 'beacon'
+            });
+          }
         });
       });
     }());
